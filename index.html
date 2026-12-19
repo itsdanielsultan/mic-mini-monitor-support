@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Check an audio input or inspect a recording with Mic Mini Monitor. Get help with the Mac and iPhone apps.">
+<title>Mic Mini Monitor Support</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./"><img src="assets/icon.png" alt="">Mic Mini Monitor</a><a href="privacy/">Privacy</a></header>
+<main>
+<h1>Check your sound</h1>
+<p class="intro">Measure a microphone before a call, follow the loudest peaks as you speak, or check an existing recording on your Mac. No account or special accessory is required.</p>
+<nav aria-label="Help topics"><a href="#input">Sound check</a><a href="#meter">Live levels</a><a href="#file">File analyzer</a><a href="#help">Get help</a></nav>
+<section id="input">
+<h2>Run a sound check</h2>
+<ol>
+<li>Choose <strong>Sound Check</strong>. Select the microphone you plan to use. On iPhone, check the input shown above the meters.</li>
+<li>Start the check and allow microphone access if asked. Stay quiet for the first three seconds so the app can measure the room.</li>
+<li>Speak at your usual volume for seven seconds. Review the difference between the voice and room levels. If your voice barely stands out, move closer or choose a quieter spot.</li>
+</ol>
+<p>Mic Mini Monitor does not record the microphone. You can change access in <strong>Privacy &amp; Security</strong> under <strong>Microphone</strong> in your device settings.</p>
+</section>
+<section id="meter">
+<h2>Read live levels</h2>
+<p>Open <strong>Live Levels</strong> on Mac, then start monitoring. On iPhone, choose <strong>Start Monitoring</strong>. A mono input has one meter. With a stereo source, the left and right channels have separate readings.</p>
+<p>Zero dBFS is the digital limit. A peak of −6 dBFS leaves six decibels of headroom. If the meter repeatedly reaches the limit, lower the input gain on the source or move back a little. Stop monitoring when you finish.</p>
+</section>
+<section id="file">
+<h2>Inspect a recording on Mac</h2>
+<p>Select <strong>File Analyzer</strong> and open a local audio file such as a WAV, AIFF or M4A. Drag over a graph to read the peak at that point. Each bar shows the strongest sample during a short interval. RMS is the average signal level across the file.</p>
+<figure>
+<video width="1536" height="960" controls preload="none" playsinline poster="assets/file-analyzer.jpg" aria-label="Silent demonstration of the Mac file analyzer" src="assets/analyzer.mp4"></video>
+<figcaption>In this <a href="assets/analyzer.mp4">18-second silent recording</a>, the Mac app reads the built-in example, pins the result as a reference, then clears it.</figcaption>
+</figure>
+<h3>Try it without microphone access</h3>
+<p>Choose <strong>Analyze Example</strong>. The included stereo file reaches the digital limit in the left channel near 9.5 seconds. Check the right channel at the same point to see the difference.</p>
+<h3>Compare two recordings</h3>
+<p>Choose <strong>Use as Reference</strong> after measuring the first file, then open another file. The differences compare the loudest peak and the highest channel RMS in each file. Choose <strong>Clear</strong> or close the window to discard the measurements.</p>
+</section>
+<section id="help">
+<h2>Get help</h2>
+<h3>No microphone signal</h3>
+<p>Check microphone permission, the selected input and any physical mute switch. If you changed devices, stop the meter, reconnect the input and start again. For multichannel inputs the Mac app measures the first two channels.</p>
+<h3>A file won’t open</h3>
+<p>Download the file to the Mac first. If it still fails, export a WAV or AIFF from your audio editor. The app only reads files, so the original stays unchanged.</p>
+<h3>Send a question or report a bug</h3>
+<p><a href="mailto:thedanielsultan@gmail.com">Email Daniel Sultan</a> or <a href="https://github.com/itsdanielsultan/mic-mini-monitor-support/issues">open a public issue</a>. Include the app version, macOS or iOS version and the steps that led to the problem. Leave recordings, personal information, file names and device serial numbers out of public reports.</p>
+<aside>The App Store version measures audio. It does not offer wireless transmitter settings, pairing or battery readouts.</aside>
+</section>
+</main>
+<footer><span>© 2026 Daniel Sultan</span><a href="privacy/">Privacy policy</a></footer>
+</body>
+</html>
